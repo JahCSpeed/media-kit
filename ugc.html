@@ -97,6 +97,14 @@ section{padding-block:var(--gap-xl) 0}
 .organic a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line)}
 .organic a:hover{color:var(--accent);border-color:var(--accent)}
 
+/* ---------- results ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:0}
+.stats div{background:var(--panel);padding:var(--gap-m);display:grid;gap:.2rem}
+.stats dt{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);order:2}
+.stats dd{margin:0;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums;order:1}
+.stats .lead dd{color:var(--accent)}
+.results-note{margin-top:var(--gap-s);font-size:.85rem;color:var(--muted)}
+
 /* ---------- why ---------- */
 .why{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .why li{background:var(--panel);padding:var(--gap-m) var(--gap-m) calc(var(--gap-m) + .1rem);display:grid;gap:.35rem;align-content:start}
@@ -146,6 +154,8 @@ footer{padding-block:var(--gap-l);color:var(--muted);font-size:.8rem}
   .clip p{font-size:.78rem}
   .poster .tag{display:none}
   .why{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div{padding:var(--gap-s) var(--gap-m)}
   .split{grid-template-columns:1fr}
   .steps{grid-template-columns:repeat(2,1fr)}
   .specs{grid-template-columns:1fr;gap:.15rem}
@@ -161,7 +171,7 @@ footer{padding-block:var(--gap-l);color:var(--muted);font-size:.8rem}
   <!-- HERO -->
   <header class="hero">
     <div class="wrap">
-      <p class="label">UGC portfolio &middot; Fall 2026</p>
+      <p class="label">UGC portfolio &middot; Winter 2026</p>
       <div class="hero-top">
         <div>
           <h1 class="name">Jah</h1>
@@ -182,6 +192,7 @@ footer{padding-block:var(--gap-l);color:var(--muted);font-size:.8rem}
       </div>
       <div class="facts">
         <span>From <b class="num">$20</b>/video</span>
+        <span><b class="num">426K</b> UGC views / 90 days</span>
         <span>Draft in <b>7 days</b></span>
         <span>Raw footage <b>included</b></span>
       </div>
@@ -207,14 +218,14 @@ footer{padding-block:var(--gap-l);color:var(--muted);font-size:.8rem}
           <p>Hook, feature walkthrough, call to action</p>
         </article>
         <article class="clip">
-          <div class="frame" data-tiktok="7611907646018293006">
-            <a class="poster" href="https://www.tiktok.com/@therealshugey/video/7611907646018293006" aria-label="Watch the problem / solution video on TikTok">
+          <div class="frame ig" data-ig="DgLdQbQqOt5">
+            <a class="poster" href="https://www.instagram.com/reel/DgLdQbQqOt5/" aria-label="Watch the latest brand video on Instagram">
               <span class="play" aria-hidden="true"></span>
-              <span class="tag">Watch on TikTok &#8599;</span>
+              <span class="tag">Watch on Instagram &#8599;</span>
             </a>
           </div>
-          <h3>Problem / solution</h3>
-          <p>Relatable pain point, product fixes it</p>
+          <h3>Latest brand video</h3>
+          <p><span class="long">My newest UGC piece, </span>on Instagram</p>
         </article>
         <article class="clip">
           <div class="frame ig" data-ig="Ddz4RcBETlb">
@@ -232,6 +243,25 @@ footer{padding-block:var(--gap-l);color:var(--muted);font-size:.8rem}
         <a href="https://www.instagram.com/therealshugey">Instagram</a> &middot;
         <a href="https://www.youtube.com/@therealshugey">YouTube</a>
       </p>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label">UGC results &middot; last 90 days</p>
+        <h2>Videos that get watched</h2>
+      </div>
+      <dl class="stats">
+        <div class="lead"><dt>Views</dt><dd>426K</dd></div>
+        <div><dt>UGC videos posted</dt><dd>301</dd></div>
+        <div><dt>Avg. views per video</dt><dd>1.4K</dd></div>
+        <div><dt>Likes</dt><dd>6.8K</dd></div>
+        <div><dt>Shares</dt><dd>2.1K</dd></div>
+        <div><dt>Comments</dt><dd>1K</dd></div>
+      </dl>
+      <p class="results-note">Combined results across my UGC campaigns, as of December 8, 2026.</p>
     </div>
   </section>
 
